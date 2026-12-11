@@ -1,0 +1,28 @@
+# ── 本地私有内容，绝不提交 ─────────────────────────────
+# 私有层：完整经历、原始素材、未脱敏内容
+private/
+*.local.md
+.env
+.env.*
+secrets/
+
+# 素材原件（录音、原始文档、截图）
+materials/_raw/
+*.mp4
+*.m4a
+*.mov
+*.wav
+archive/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+*.swp
+.idea/
+.vscode/
+node_modules/
+
+# 交接与日志（可选公开）
+logs/private/
+# 构建期私有配置（GitHub 用户名 + 公开邮箱），本地专用
+.publish-local.json
