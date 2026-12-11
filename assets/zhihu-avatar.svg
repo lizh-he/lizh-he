@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="李志河 · 知乎头像">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#12253c"/>
+    </linearGradient>
+    <linearGradient id="path2" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d8db0"/>
+      <stop offset="45%" stop-color="#38c9b8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <filter id="glow2" x="-60%" y="-60%" width="220%" height="220%">
+      <feGaussianBlur stdDeviation="10" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="400" height="400" fill="url(#bg2)"/>
+
+  <!-- 散乱：只保留 4 点 3 线，暗示「问题很多」但不噪 -->
+  <g stroke="#7d9cbd" stroke-width="5" fill="none" opacity="0.6" stroke-linecap="round">
+    <path d="M96 92 L156 76 L132 142"/>
+    <path d="M156 76 L214 108"/>
+  </g>
+  <g fill="#a3bcd6">
+    <circle cx="96" cy="92" r="11"/>
+    <circle cx="156" cy="76" r="9"/>
+    <circle cx="132" cy="142" r="10"/>
+    <circle cx="214" cy="108" r="11"/>
+  </g>
+
+  <!-- 主路径：更粗、角度更锐利，小尺寸下轮廓清晰 -->
+  <path d="M74 214 L170 214 L236 262 L318 262"
+        stroke="url(#path2)" stroke-width="13" fill="none"
+        stroke-linecap="round" stroke-linejoin="round" filter="url(#glow2)"/>
+
+  <!-- 起点：实心方块（与终点实心圆形成方-圆对照） -->
+  <rect x="54" y="195" width="38" height="38" rx="7" fill="#a3bcd6"/>
+
+  <!-- 终点：实心圆 + 外环，双重高对比 -->
+  <circle cx="322" cy="262" r="36" fill="none" stroke="#2dd4bf" stroke-width="5" opacity="0.4"/>
+  <circle cx="322" cy="262" r="23" fill="#2dd4bf"/>
+
+  <!-- 字标：加大加粗，小尺寸下仍能认出是个人品牌 -->
+  <text x="200" y="344" font-family="WenQuanYi Zen Hei, Helvetica, Arial, sans-serif"
+        font-size="52" font-weight="600" fill="#f0f6fc" text-anchor="middle" letter-spacing="3">LZHE</text>
+  <rect x="152" y="360" width="96" height="4" rx="2" fill="#2dd4bf" opacity="0.85"/>
+</svg>

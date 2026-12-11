@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800" width="100%" height="100%" preserveAspectRatio="xMidYMid slice" role="img" aria-label="李志河 · 企业级 AI Agent 落地">
+  <defs>
+    <linearGradient id="bgs" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#14263a"/>
+      <stop offset="52%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#0f1f31"/>
+    </linearGradient>
+    <linearGradient id="pths" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6d8db0"/>
+      <stop offset="50%" stop-color="#38c9b8"/>
+      <stop offset="100%" stop-color="#2dd4bf"/>
+    </linearGradient>
+    <radialGradient id="hals" cx="0.82" cy="0.2" r="0.55">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="gls" x="-50%" y="-50%" width="200%" height="200%">
+      <feGaussianBlur stdDeviation="7" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bgs)"/>
+  <rect width="800" height="800" fill="url(#hals)"/>
+
+  <!-- 文字区：全部在上半，避开图形 -->
+  <g font-family="WenQuanYi Zen Hei, Helvetica, Arial, sans-serif">
+    <text x="66" y="128" font-size="50" font-weight="600" fill="#f2f7fc" letter-spacing="1">企业级 AI Agent</text>
+    <text x="66" y="196" font-size="50" font-weight="600" fill="#f2f7fc" letter-spacing="1">从 0 到 1 落地</text>
+    <rect x="66" y="228" width="76" height="6" rx="3" fill="#2dd4bf"/>
+    <text x="66" y="282" font-size="21" fill="#a9c2da">只讲跑过生产的</text>
+    <text x="66" y="320" font-size="21" fill="#a9c2da">排查顺序 · 需求清单 · 成本拆解</text>
+    <text x="66" y="372" font-size="20" fill="#7f9dc0" letter-spacing="0.5">李志河 · 16 年后端 · 高级技术经理</text>
+  </g>
+
+  <!-- 散乱节点 -->
+  <g stroke="#6d8db0" stroke-width="2.4" fill="none" opacity="0.5">
+    <path d="M470 452 L545 424 L528 508"/>
+    <path d="M545 424 L620 462 L600 536"/>
+    <path d="M528 508 L620 462"/>
+    <path d="M470 452 L528 508"/>
+    <path d="M620 462 L672 434"/>
+  </g>
+  <g fill="#9db8d4" opacity="0.85">
+    <circle cx="470" cy="452" r="7"/><circle cx="545" cy="424" r="6"/>
+    <circle cx="528" cy="508" r="7"/><circle cx="620" cy="462" r="8"/>
+    <circle cx="600" cy="536" r="6"/><circle cx="672" cy="434" r="6"/>
+  </g>
+
+  <!-- 主路径：独占下半区 -->
+  <path d="M96 640 L250 640 L322 700 L636 700"
+        stroke="url(#pths)" stroke-width="9" fill="none"
+        stroke-linecap="round" stroke-linejoin="round" filter="url(#gls)"/>
+  <rect x="68" y="618" width="44" height="44" rx="8" fill="#9db8d4"/>
+  <circle cx="656" cy="700" r="34" fill="none" stroke="#2dd4bf" stroke-width="4" opacity="0.4"/>
+  <circle cx="656" cy="700" r="21" fill="#2dd4bf"/>
+
+  <g font-family="WenQuanYi Zen Hei, Helvetica, Arial, sans-serif">
+    <text x="66" y="772" font-size="17" fill="#4f6b8b" letter-spacing="1">github.com/lizh-he</text>
+  </g>
+</svg>
