@@ -1,9 +1,9 @@
 # 李志河 · Li Zhihe
 
-<img src="./assets/gh-banner.jpg" width="100%" alt="李志河 · AI 应用落地">
+<img src="./assets/gh-banner.svg" width="100%" alt="李志河 · AI 应用落地">
 
 <p align="center">
-  <img src="./assets/gh-avatar.jpg" width="96" height="96" alt="李志河" style="border-radius:50%">
+  <img src="./assets/gh-avatar.svg" width="96" height="96" alt="李志河" style="border-radius:50%">
 </p>
 
 <p align="center">
@@ -11,7 +11,6 @@
 </p>
 
 <p align="center">
-  <a href="./assets/..."></a>
   天津 base · 可远程 · <a href="mailto:415212943@qq.com">415212943@qq.com</a>
 </p>
 

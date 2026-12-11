@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 480" width="1600" height="480" role="img" aria-label="李志河 · 企业级 AI Agent 落地">
+  <defs>
+    <linearGradient id="bgg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#16293d"/>
+      <stop offset="55%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#102031"/>
+    </linearGradient>
+    <linearGradient id="line" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#5b7ba3" stop-opacity="0.15"/>
+      <stop offset="45%" stop-color="#7f9dc0" stop-opacity="0.6"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0.95"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.78" cy="0.5" r="0.42">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0.16"/>
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1600" height="480" fill="url(#bgg)"/>
+  <rect width="1600" height="480" fill="url(#glow)"/>
+
+  <g stroke="#5b7ba3" stroke-width="1.2" fill="none" opacity="0.55">
+    <path d="M120 150 L220 110 L300 190 L200 240 Z"/>
+    <path d="M220 110 L340 150 L300 190"/>
+    <path d="M200 240 L300 190 L390 250 L290 300 Z"/>
+    <path d="M300 190 L420 220"/>
+    <path d="M290 300 L400 340"/>
+  </g>
+  <g fill="#8fa9c9" opacity="0.9">
+    <circle cx="120" cy="150" r="8"/><circle cx="220" cy="110" r="8"/>
+    <circle cx="300" cy="190" r="10"/><circle cx="200" cy="240" r="8"/>
+    <circle cx="390" cy="250" r="9"/><circle cx="290" cy="300" r="8"/>
+    <circle cx="420" cy="220" r="7"/><circle cx="400" cy="340" r="7"/>
+  </g>
+
+  <g stroke="url(#line)" stroke-width="2" fill="none">
+    <path d="M470 250 L1420 250"/>
+    <path d="M470 250 L560 200 L650 300 L740 210 L830 290 L920 220 L1010 280 L1100 230 L1190 270 L1280 235 L1370 255 L1420 250"/>
+  </g>
+  <g fill="#0f2033" stroke="#2dd4bf" stroke-width="2">
+    <circle cx="560" cy="200" r="9"/><circle cx="650" cy="300" r="9"/>
+    <circle cx="740" cy="210" r="9"/><circle cx="830" cy="290" r="9"/>
+    <circle cx="920" cy="220" r="9"/><circle cx="1010" cy="280" r="9"/>
+    <circle cx="1100" cy="230" r="9"/><circle cx="1190" cy="270" r="9"/>
+    <circle cx="1280" cy="235" r="9"/>
+  </g>
+  <circle cx="1420" cy="250" r="14" fill="#2dd4bf"/>
+  <circle cx="1420" cy="250" r="26" fill="none" stroke="#2dd4bf" stroke-width="1.5" opacity="0.4"/>
+
+  <g stroke="#5b7ba3" stroke-width="1.1" fill="none" opacity="0.35">
+    <path d="M120 380 L1420 380"/>
+    <path d="M200 380 L200 420"/><path d="M360 380 L360 420"/>
+    <path d="M520 380 L520 420"/><path d="M680 380 L680 420"/>
+    <path d="M840 380 L840 420"/><path d="M1000 380 L1000 420"/>
+    <path d="M1160 380 L1160 420"/><path d="M1320 380 L1320 420"/>
+  </g>
+  <g fill="#5b7ba3" opacity="0.5">
+    <circle cx="200" cy="420" r="5"/><circle cx="360" cy="420" r="5"/>
+    <circle cx="520" cy="420" r="5"/><circle cx="680" cy="420" r="5"/>
+    <circle cx="840" cy="420" r="5"/><circle cx="1000" cy="420" r="5"/>
+    <circle cx="1160" cy="420" r="5"/><circle cx="1320" cy="420" r="5"/>
+  </g>
+
+  <text x="120" y="112" font-family="WenQuanYi Zen Hei, Helvetica, Arial, sans-serif" font-size="52" font-weight="600" fill="#eef4fa">李志河 · Li Zhihe</text>
+  <text x="120" y="152" font-family="WenQuanYi Zen Hei, Helvetica, Arial, sans-serif" font-size="24" fill="#9fb6cf" letter-spacing="1">16 年后端 · 企业级 AI Agent 从 0 到 1 · 高级技术经理</text>
+</svg>
