@@ -36,7 +36,7 @@
 
 ## 能力矩阵
 
-> 熟练度按「能独立上线并背锅」为专家级标准。每项能力的证据在 [digital-assets 仓库](https://github.com/lizh-he/digital-assets/tree/main/cases)。
+> 熟练度按「能独立上线并背锅」为专家级标准。每项能力的证据在 [digital-assets 仓库](https://github.com/lizh-he/digital-assets/tree/main/cases)（8 个脱敏案例，编号与作者私有案例库一致）。
 
 | 能力 | 熟练度 | 实战年限 |
 |---|---|---|
@@ -69,14 +69,16 @@
 降 token 降的是最小分母。
 （这段是判断方法，不是某个项目的账单；具体区间要看你自己的团队和用量来算。）
 
-## 脱敏案例（全部 6 个，可直接读）
+## 脱敏案例（8 个，可直接读）
 
 - [CASE-01 生产级 Agent 的告警口径治理](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-01.md)
-- [CASE-02 Agent 稳定性与降级设计](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-02.md)
-- [CASE-03 模型评测与 Bad Case 闭环](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-03.md)
+- [CASE-02 新业务线 0→1 的系统搭建](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-02.md)
+- [CASE-03 跨系统审核链路的数据一致性](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-03.md)
 - [CASE-04 遗留系统重构与能力收口](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-04.md)
-- [CASE-05 跨系统审核链路的数据一致性](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-05.md)
-- [CASE-06 新业务线 0→1 的系统搭建](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-06.md)
+- [CASE-05 模型评测与 Bad Case 闭环](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-05.md)
+- [CASE-07 回答指纹与漂移归因机制](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-07.md)
+- [CASE-08 ES 跨大版本无缝迁移](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-08.md)
+- [CASE-09 Agent 稳定性与降级设计](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-09.md)
 
 ## 资产库
 
