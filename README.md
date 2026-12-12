@@ -30,7 +30,7 @@
 | 「我们要做个智能客服」，但需求说不清 | 先问 5 个问题再动手：场景是高频还是偶发、错了代价多大、数据能不能出域、有没有人在用、验收标准是什么。**场景不收敛就别开工** | 需求澄清清单 · 场景收敛建议 · 验收标准定义 |
 | Agent 上线了，但效果时好时坏 | 先分清是检索问题还是生成问题。90% 的「效果不好」是召回不准，不是模型不行。检索侧没做好就换模型，基本是烧钱 | 召回链路诊断 · 排序去重策略 · 效果指标定义 |
 | Demo 跑得好，上不了生产 | Demo 到生产差 8 件事：评测集、降级策略、告警口径、成本控制、人工接管、Bad Case 闭环、监控、验收标准。**前 3 件不做，后面全是补丁** | 生产化改造清单 · 上线前体检报告 · 优先级排期 |
-| 模型成本压不下来 | 成本三段拆：人力 40-60%、模型调用、运维迭代（首年开发费的 15-25%/年）。**token 降一半，总价只降一成**——降的是最小分母，别指望靠降 token 省钱 | 成本拆解模型 · SaaS vs 自研判断表 · 保守区间估算 |
+| 模型成本压不下来 | 成本三段拆：人力是大头、模型调用、运维迭代（首年开发费的一个固定比例）。**token 降一半，总价只降一成**——降的是最小分母，别指望靠降 token 省钱 | 成本拆解模型 · SaaS vs 自研判断表 · 保守区间估算 |
 | 线上告警不可信，团队不知道该不该慌 | AI 系统的告警必须和真实失败路径逐条对齐。模型调用失败、超时、重试耗尽、工具调用异常是四种不同的失败，混在一起统计既漏报又重复 | 失败路径梳理 · 告警口径方案 · 唯一计数口径设计 |
 | 老系统迭代多年，改不动了 | 重构的第一步不是改代码，是重新划分模块边界。**代码混乱的根因通常在边界不清，不在语法** | 重构路线图 · 模块边界设计 · 灰度切换方案 |
 
@@ -65,15 +65,18 @@
 #### 「成本能不能降」
 
 我会先给你成本三段拆解。
-人力占 40-60%，模型调用只是一段，运维按首年开发费的 15-25%/年预留。
+人力是大头，模型调用只是一段，运维按首年开发费的一个固定比例预留。
 降 token 降的是最小分母。
+（这段是判断方法，不是某个项目的账单；具体区间要看你自己的团队和用量来算。）
 
-## 精选案例
+## 脱敏案例（全部 6 个，可直接读）
 
-- [生产级 Agent 的告警口径治理](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-01.md)
-- [跨系统审核链路的数据一致性](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-02.md)
-- [多年迭代系统的重构与能力收口](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-03.md)
-- [新业务线 0→1 的系统搭建](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-04.md)
+- [CASE-01 生产级 Agent 的告警口径治理](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-01.md)
+- [CASE-02 Agent 稳定性与降级设计](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-02.md)
+- [CASE-03 模型评测与 Bad Case 闭环](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-03.md)
+- [CASE-04 遗留系统重构与能力收口](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-04.md)
+- [CASE-05 跨系统审核链路的数据一致性](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-05.md)
+- [CASE-06 新业务线 0→1 的系统搭建](https://github.com/lizh-he/digital-assets/blob/main/cases/CASE-06.md)
 
 ## 资产库
 
